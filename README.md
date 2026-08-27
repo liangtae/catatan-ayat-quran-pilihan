@@ -1,5 +1,3 @@
-Quran Notes
-
 Quran Notes adalah aplikasi web personal untuk mencatat arti, terjemahan, transliterasi, dan hikmah dari ayat-ayat Al-Qur'an.
 
 Aplikasi ini dirancang sebagai buku catatan digital yang sederhana, ringan, dan dapat digunakan langsung di browser tanpa membutuhkan server, database, atau akun pengguna.
